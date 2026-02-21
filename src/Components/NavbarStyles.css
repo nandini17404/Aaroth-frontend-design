@@ -1,0 +1,459 @@
+*{
+  -webkit-font-smoothing: inherit;
+}
+.section {
+  padding: 74px 0;
+  border-bottom: 5px solid #0f1111;
+  box-shadow: 0px 5px 10px rgb(11 12 12 / 77%);
+}
+body{
+  background: #ffffff;
+  color: #F2F3F2;
+
+}
+
+.NavbarItems {
+  display: flex;
+  background-color: rgb(251, 255, 255);
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  box-shadow: 0 15px 15px 0 rgba(0, 0, 0, 0.25);
+  width: 100%;
+  height: 60px;
+  border-radius: 0px;
+  font-size: medium;
+  font-family: 'Fira Sans Condensed', sans-serif;
+
+}
+
+.navbar-logo {
+  width: 100px;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.menu-icons {
+  display: none;
+}
+
+.menu-icons i {
+  color: rgb(30, 123, 123);
+  font-size: 1.22rem;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links {
+  text-decoration: none;
+  color: rgb(30, 123, 123);
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding: 0.7rem 1rem;
+  white-space: nowrap;
+}
+
+.nav-links:hover {
+  background-color: rgb(30, 123, 123);
+  color: #fff;
+  border-radius: 2px;
+  transition: all 0.2s ease-in-out;
+}
+
+@media screen and (min-width: 851px) {
+  .nav-menu {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .menu-icons {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 850px) {
+  .NavbarItems {
+    z-index: 99;
+  }
+
+  .nav-menu {
+    display: none;
+    flex-direction: column;
+    justify-content: flex-start;
+    background: rgb(251, 255, 255);
+    width: 100%;
+    height: auto;
+    position: absolute;
+    top: 80px;
+    left: -100%;
+    opacity: 1;
+    align-items: stretch;
+    padding: 80px 0 30px 0;
+    margin: 0;
+    z-index: -1;
+  }
+
+  .nav-menu.active {
+    display: flex;
+    left: 0;
+    opacity: 1;
+    z-index: -1;
+    transition: 0.3s ease-in-out;
+  }
+
+  .nav-links {
+    display: block;
+    width: 100%;
+    font-size: 1.2rem;
+    padding: 2rem 0;
+    text-align: center;
+  }
+
+  .nav-links:hover {
+    background: rgb(30, 123, 123);
+    color: #fff;
+    border-radius: 2px;
+    transition: all 0.2s ease-in-out;
+  }
+
+  .menu-icons {
+    display: block;
+    cursor: pointer;
+  }
+}
+.container {
+  max-width: 1200px;
+  /* margin: 40px auto; */
+  padding: 76px;
+  /* border: 1px solid #ddd; */
+  padding-top: 10px;
+}
+
+
+
+/* ContactUs.css */
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  text-decoration-color: #12100E;
+  font-family: 'Fira Sans Condensed', sans-serif;
+  font-weight: 400;
+  background-color:rgb(255, 255, 255);
+
+}
+
+.contact-box {
+  display:contents;
+  width: 100%;
+  max-width: 1200px;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(22, 22, 22, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  color: #0a0a0a;
+
+}
+
+.contact-left {
+  flex: 1;
+  padding: 20px;
+  border-right: 2px solid #121111;
+}
+
+
+.logo-left {
+  margin-bottom: 20px;
+}
+
+.logo-left img {
+  width: 30%;
+}
+.logo-right img{
+  width: 18%;
+}
+
+.map {
+  margin-top: 20px; /* Space between logo and map */
+}
+
+.map iframe {
+  width: 100%;
+  height: 250px;
+  border: 2px solid #0a0a0a; /* Border around the map */
+}
+
+.contact-info {
+    margin-top: 11px;
+}
+
+.contact-info a {
+  color: #1a8b87;
+  text-decoration: none;
+  
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+.contact-right {
+  flex: 1;
+  padding: 20px;
+}
+
+.contact-right h2 {
+  margin-top: 0;
+  color: #0a0a0a;
+
+}
+
+.contact-right form {
+  margin-left: 89px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.contact-right form label {
+  margin-bottom: 5px;
+  color: #0a0a0a;
+
+  font-weight: 400;
+}
+
+.contact-right form input,
+.contact-right form textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #1c1b1b;
+  border-radius: 4px;
+  width: calc(100% - 22px); /* Full width minus padding and border */
+}
+
+.contact-right form textarea {
+  height: 150px; /* Adjust height as needed */
+  resize: vertical; /* Allows vertical resizing of textarea */
+  color: #0a0a0a;
+
+}
+
+.contact-right form input[type="submit"] {
+  background-color: #197165;
+  color: rgb(14, 14, 14);
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+}
+
+.contact-right form input[type="submit"]:hover {
+  background-color: rgb(11, 66, 66);
+}
+
+.contact-left img{
+  align-items: center;
+}
+
+
+/* Global styles */
+
+body {
+  font-family: 'Fira Sans Condensed', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar styles */
+
+.navbar {
+  background-color: #5a5959;
+  color: #fff;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative; /* add this to make the navbar sticky */
+  top: 0;
+  width: 100%;
+  z-index: 1; /* add this to make the navbar on top of the carousel */
+  margin-bottom: 0; /* remove the margin bottom */
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-right: 1rem;
+}
+
+.navbar-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-nav li {
+  margin-right: 1rem;
+}
+
+.navbar-nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.navbar-nav a:hover {
+  color: #ccc;
+}
+
+/* Carousel styles */
+
+/* Global Styles */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* Container Styles */
+
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 80px;
+  border: 1px solid #ddd;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Home Styles */
+
+
+
+/* Hero Styles */
+
+.hero {
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 24px;
+  margin-bottom: 40px;
+}
+.about-us-page {
+  max-width: 1200px; /* Increased width from 800px to 1200px */
+  margin: 40px auto;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+}
+.info-box{
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    }
+
+
+/* AboutUs.css */
+
+
+/* Product.css */
+
+/* Ensure to include these styles in your Product.css file or inline styles as needed */
+
+/* home.css */
+
+.quote {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+.right-side {
+  padding: 20px;
+}
+
+/* Home */
+.box-container {
+  display: flex;
+  justify-content: space-between;
+  margin: 70px;
+  font-family: 'Fira Sans Condensed', sans-serif;
+  font-weight: 400;
+}
+
+.box {
+  width: 400px;
+  height: 30px;
+  padding-top: 20%; /* Aspect ratio to maintain square shape */
+  background: radial-gradient(666px at 0.4% 48%, rgb(97, 156, 164) 0%, rgb(8, 8, 8) 97.5%);  
+  border: 1px solid rgb(127,127,127); /* Light border around the boxes */
+  border-radius: 20px;
+  box-shadow: 0px 0px 10px rgba(0, 0.25, 1, 0.5); /* Subtle shadow for the boxes */
+  position: relative; /* For absolute positioning of content */
+  padding-bottom: 30px; /* Space for the dots */
+}
+
+.box::before {
+  content: "";
+  display: block;
+  padding-top: 100%; /* Maintains a square aspect ratio */
+}
+
+.box-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  margin: 2px;
+  height: calc(100% - 30px); /* Adjust height to fit content without overlapping dots */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center; /* Center text horizontally */
+  overflow: hidden;
+}
+
+.dots {
+  position: absolute;
+  bottom: 10px; /* Space between content and dots */
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 5px; /* Space between dots */
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background-color: white; /* Dot color */
+  border-radius: 50%;
+}
+
+.box::before {
+  content: "";
+  display: block;
+  padding-top: 100%;
+  margin-left: 69px;
+  padding-right: -30px;
+}

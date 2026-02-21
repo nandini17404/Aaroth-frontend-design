@@ -1,0 +1,35 @@
+{
+  "files": {
+    "main.css": "/static/css/main.7c221aa1.css",
+    "main.js": "/static/js/main.748a9abd.js",
+    "static/media/vi.mp4": "/static/media/vi.a7e4daab05c026c438e3.mp4",
+    "static/media/yoga.jpg": "/static/media/yoga.600969df02de028de11c.jpg",
+    "static/media/tag.jpg": "/static/media/tag.f315358727965d7aaf4d.jpg",
+    "static/media/tag1.jpg": "/static/media/tag1.6d175bd520d69e6b4ea4.jpg",
+    "static/media/santosh.jpg": "/static/media/santosh.1067f3c9b2ce926be129.jpg",
+    "static/media/weight.jpg": "/static/media/weight.aa0524d5b814e43fa3bc.jpg",
+    "static/media/crieya.png": "/static/media/crieya.c6a9c956926bfd5ad0e0.png",
+    "static/media/mrunal.jpg": "/static/media/mrunal.a6ad19997e86fe67d1cc.jpg",
+    "static/media/product.png": "/static/media/product.afaadce292f512ecf148.png",
+    "static/media/logo.png": "/static/media/logo.3305d5c07194b5bbe306.png",
+    "static/media/shripad.jpg": "/static/media/shripad.e6c033243a1e1a2d7317.jpg",
+    "static/media/aaroth.jpg": "/static/media/aaroth.812334b19c9082d5e18f.jpg",
+    "static/media/swaritt.jpg": "/static/media/swaritt.52f81a4125178cf57dae.jpg",
+    "static/media/nandini.jpg": "/static/media/nandini.19cf645306bdc7925caf.jpg",
+    "static/media/MITADTmit.png": "/static/media/MITADTmit.940036c8a86430fb2f07.png",
+    "static/media/pr.jpg": "/static/media/pr.5c5e7ed82bd5bbc33534.jpg",
+    "static/media/graph.png": "/static/media/graph.48ebe37dd572114102c4.png",
+    "static/media/surya.jpg": "/static/media/surya.4d933cb9aac8be5a6142.jpg",
+    "static/media/j.jpg": "/static/media/j.1ebb3e669d0e59c22370.jpg",
+    "static/media/hitansh.jpg": "/static/media/hitansh.0f663d850a72aa0527fa.jpg",
+    "static/media/grey.png": "/static/media/grey.bb61ada59f329f5a5b2e.png",
+    "static/media/mohan.jpg": "/static/media/mohan.06e2da65c2f0fe3868b0.jpg",
+    "index.html": "/index.html",
+    "main.7c221aa1.css.map": "/static/css/main.7c221aa1.css.map",
+    "main.748a9abd.js.map": "/static/js/main.748a9abd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7c221aa1.css",
+    "static/js/main.748a9abd.js"
+  ]
+}

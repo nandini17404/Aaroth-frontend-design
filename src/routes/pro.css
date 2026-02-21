@@ -1,0 +1,369 @@
+.header-image {
+    width: 100%;
+    height: 650px;
+    background-color: #F2F3F2	;
+    margin-top: -2.7%;
+    margin-bottom: 20%;
+    position: relative;
+  }
+  
+  .transparent-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.2;
+    z-index: 1;
+  }
+  .content {
+    flex: 2 1;
+    max-width: 100%;
+    color: #080707 !important;
+    margin-left: 60%;
+    font-family: 'Fira Sans Condensed', sans-serif;
+    font-weight: 400;
+    transform: translateY(20px);
+    transition: transform 3s ease-in-out;
+    padding-top: 65px;
+  }
+  
+  .t-content{
+      flex: 2 1;
+      max-width: 100%;
+      color: #0d0c0c ;
+      margin-left: 60%;
+      font-family: 'Fira Sans Condensed', sans-serif;
+      font-weight: 400;
+      transform: translateY(20px);
+      transition: transform 3s ease-in-out;
+      padding-top: 40px;}
+    
+  
+  
+  .image {
+    position: absolute;
+    top: 4%;
+    left: 16.5%;
+    width: auto;
+    height: 129%;
+    z-index: 2;
+  }
+  
+  .features {
+    padding: 20px;
+    color: #000000;
+    font-family: 'Fira Sans Condensed', sans-serif;
+    margin-left: -20px;
+    margin-right: -20px;
+    margin-top: -8%;
+  }
+  
+  .heading {
+      text-align: center;
+      margin-bottom: -70px;
+      font-size: 2rem;
+      color: #093a37;
+      font-weight: 700;
+      font-family: "Nanum Gothic", sans-serif !important;
+      text-shadow: 
+      0 0 45px rgba(255, 255, 255, 0.5),
+      0 0 1px rgb(13, 3, 3),
+      0 0 2px rgba(23, 85, 70, 0.14),
+      0 0 0px rgba(119, 154, 154, 0.7),
+      0 0 4px rgba(16, 59, 59, 0.997),
+      0 0 3px rgba(9, 43, 43, 0.7),
+      0 0 1px rgba(6, 26, 26, 0.7);
+  
+  
+  }
+  
+  .box-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 45px; /* Increase the space between boxes */
+    justify-content: space-between;
+    margin-bottom: 40px; 
+    margin: 170px;
+  }
+  
+  .box {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: calc(33.333% - 30px);
+    background: rgba(255, 253, 253, 0.52);
+    border: 1px solid rgb(238, 238, 238);
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(194, 194, 194, 0.425);
+    padding: 20px;
+    color: #090808;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 10%;
+    height: 300px;
+    padding: 20px;
+    flex-direction: column-reverse;
+    flex-wrap: wrap;
+    align-content: stretch;
+    justify-content: space-around;
+    box-shadow: 
+    0 0 45px rgba(210, 207, 207, 0.982),
+    0 0 1px rgb(13, 3, 3),
+    0 0 9px rgba(23, 85, 70, 0.14),
+    0 0 0px rgba(119, 154, 154, 0.7),
+    
+  }
+  
+  .box-icon {
+    display: inline-block;
+    margin-right: 100px;
+    margin-top: -150px;
+    height: 160%;
+    
+  }
+  
+  
+  .box-content {
+      font-family: 'Fira Sans Condensed', sans-serif;
+      font-weight: 400;
+      font-size: 1.15rem;
+      line-height: 1.6;
+      position: absolute;
+      top: 17px;
+      left: 2px;
+      width: 89%;
+      margin: 22px;
+      height: calc(100% - 0px);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+      align-content: flex-start;
+      flex-wrap: nowrap;
+      flex-direction: column;
+  }
+  .dot {
+    width: 10px;
+    height: 10px;
+    background-color: rgb(30,123,123);
+    border-radius: 50%;
+    margin-bottom: 60px;
+    box-shadow: 
+    0 0 5px rgba(255, 255, 255, 0.5),
+    0 0 10px rgba(255, 255, 255, 0.5),
+    0 0 2px rgba(41, 41, 41, 0.14);
+  }
+  
+  .technical-specifications {
+    padding: 30px;
+    margin-top: -150px;
+    font-size: 1.2rem;
+    color: #070707;
+    font-family: 'Fira Sans Condensed', sans-serif;
+    font-weight: 500;
+  }
+  
+  
+  .spec-heading {
+    font-size: 2.3rem;
+    font-weight: bold;
+    margin-bottom: 90px;
+    color: #093a37;
+    margin-left: 550px;
+    margin-top: 60px;
+    font-family: "Nanum Gothic", sans-serif !important;
+    text-shadow: 
+    0 0 45px rgba(255, 255, 255, 0.5),
+    0 0 1px rgb(13, 3, 3),
+    0 0 2px rgba(23, 85, 70, 0.14),
+    0 0 0px rgba(119, 154, 154, 0.7),
+    0 0 4px rgba(16, 59, 59, 0.997),
+    0 0 3px rgba(9, 43, 43, 0.7),
+    0 0 1px rgba(6, 26, 26, 0.7);
+  }
+  
+  .spec-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 5%;
+    box-shadow: 
+    0 0 5px rgba(255, 255, 255, 0.5),
+    0 0 10px rgba(255, 255, 255, 0.5),
+    0 0 2px rgba(255, 255, 255, 0.14),
+    0 0 4px rgba(13, 62, 62, 0.7);
+  }
+  
+  .spec-table th, .spec-table td {
+    border: 1px solid #070707;
+    padding: 17px;
+    text-align: left;
+  }
+  
+  .spec-table th {
+    background-color: rgba(17, 86, 86, 0.938);
+    color:#e6e9f0;
+    font-size: 1.4rem;
+    box-shadow: 
+    0 0 5px rgba(255, 255, 255, 0.5),
+    0 0 10px rgba(255, 255, 255, 0.144),
+    0 0 2px rgba(255, 255, 255, 0.14),
+    0 0 3px rgba(119, 154, 154, 0.7),
+    0 0 41px rgba(9, 56, 56, 0.997),
+    0 0 5px rgba(6, 60, 60, 0.7),
+    0 0 6px rgba(13, 62, 62, 0.7);
+  }
+  
+  .spec-table td {
+    background-color:hsla(0, 0%, 100%, 0.907);
+    box-shadow: 
+    0 0 3px rgba(206, 230, 230, 0.7),
+    0 0 41px rgba(9, 56, 56, 0),
+    0 0 5px rgba(6, 60, 60, 0),
+    0 0 6px rgba(13, 62, 62, 0.7);  
+  }
+  .dotted-background {
+    background: radial-gradient(circle, #000 1px, transparent 1px); /* Black dots */
+    background-size: 10px 10px; /* Adjust the size of the dots */
+    padding: 20px;
+    border-radius: 10px;
+  }
+  
+  .gallery {
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .gallery-heading {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Adjust min-width as needed */
+    gap: 10px;
+    justify-content: center;
+  }
+  
+  .gallery-item {
+    width: 97%;
+    padding-top: 100%;
+    background: linear-gradient(to top, #e6e9f0 0%, #eef1f5 100%);
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+    height: 4px;
+  }
+  
+  .gallery-item img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image covers the square area */
+  }
+  /* CSS Animations */
+  /* CSS Animations */
+  @keyframes floatIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px); /* Start slightly below the final position */
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0); /* End at the final position */
+    }
+  }
+  .features {
+    opacity: 0;
+    transform: translateY(20px); /* Initial position for transition effect */
+    transition: opacity 1s ease-in-out, transform 1s ease-in-out;
+  }
+  
+  .features.floatIn {
+    opacity: 1;
+    transform: translateY(0); /* End position for transition effect */
+  }
+  
+
+
+  <div className="content">
+  <img className="logo" src={Logo} alt="Company Logo" />
+  <h2>CORE OBJECTIVES</h2>
+
+  <div className="box-content">
+    <div className="left-section">
+      <div className="pencil-shape">
+        <p>To enable translation of an innovative idea to be a prototype & leading to promising innovations.</p>
+      </div>
+      <div className="pencil-shape">
+        <p>To provide a platform to faster experimentation & modify approaches in the idea to market journey.</p>
+      </div>
+      <div className="pencil-shape">
+        <p>To generate innovative solutions relevant to the global & local problem.</p>
+      </div>
+      <div className="pencil-shape">
+        <p>To attract a large number of MITADT students who demonstrate a problem-solving zeal & abilities to work on their new technology/knowledge/innovation based start-ups.</p>
+      </div>
+      <div className="pencil-shape">
+        <p>To enhance the pre-incubation pipeline & incubation projects in terms of quality POCs to nurture as incubator.</p>
+      </div>
+      <div className="pencil-shape">
+        <p>To build a vibrant innovation ecosystem across university by establishing prototype & innovation labs & a network between innovators, academia, mentors, industry, incubators & foundations.</p>
+      </div>
+    </div>
+
+    {/* Add Font Awesome icons with text to the left and right sections */}
+    <div className="icon-container">
+      <div className="left-icons">
+        <div className="icon-with-text">
+          <FontAwesomeIcon icon={faGears} size="2x" />
+          <span>Advance Materials & Infrastructure</span>
+        </div>
+        <div className="icon-with-text">
+          <FontAwesomeIcon icon={faBuildingWheat} size="2x" />
+          <span>Agriculture & Food Technology</span>
+        </div>
+        <div className="icon-with-text">
+          <FontAwesomeIcon icon={faShieldHalved} size="2x" />
+          <span>Defence,Space & Security</span>
+        </div>
+        <div className="icon-with-text">
+          <FontAwesomeIcon icon={faBook} size="2x" />
+          <span>Education & Buisness Excellence</span>
+        </div>
+        <div className="icon-with-text">
+          <FontAwesomeIcon icon={faLightbulb} size="2x" />
+          <span>Energy & Sustainability</span>
+        </div>
+      </div>
+
+      <div className="right-icons">
+        <div className="icon-with-text">
+          <FontAwesomeIcon icon={faStethoscope} size="2x" />
+          <span>Healthcare Technologies & Medical Devices</span>
+        </div>
+        <div className="icon-with-text">
+          <FontAwesomeIcon icon={faScrewdriverWrench} size="2x" />
+          <span>Manufacturing & Industry 4.0</span>
+        </div>
+        <div className="icon-with-text">
+          <FontAwesomeIcon icon={faPhotoFilm} size="2x" />
+          <span>Media & Entertainment</span>
+        </div>
+        <div className="icon-with-text">
+          <FontAwesomeIcon icon={faLeaf} size="2x" />
+          <span>Sustainable Design & Habitat</span>
+        </div>
+        <div className="icon-with-text">
+          <FontAwesomeIcon icon={faTruck} size="2x" />
+          <span>Transport & Mobility</span>
+        </div>
+      </div>
+    </div>

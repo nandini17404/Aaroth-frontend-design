@@ -1,0 +1,120 @@
+/* Footer.css */
+.footer {
+  background-color: rgb(182, 182, 182);
+  color: black;
+  font-weight: 500;
+  padding: 20px; /* Adjust padding as needed */
+  }
+  .justify-content-center {
+    justify-content: center !important;
+    background-color: rgb(182, 182, 182);
+  }
+/* Footer.css */
+/* Footer.css */
+.footer {
+  background-color: rgb(182, 182, 182);
+  color: black;
+  font-weight: 500;
+  padding: 20px;
+  }
+  
+  .row.no-gutters {
+    margin-right: 0;
+    margin-left: 0;
+  }
+  
+  .logo-col {
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+  }
+  
+  .logo {
+    max-width: 150px;
+    margin-left: 100px;
+}
+  
+  .link-column {
+    margin-bottom: 20px; /* Space out the link columns */
+  }
+  
+  .link-column h5 {
+    border-bottom: 1px solid white;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .link-column ul {
+    list-style-type: none;
+    padding-left: 0;
+  }
+  
+  .link-column ul li {
+    margin-bottom: 5px;
+  }
+  
+  .link-column ul li a {
+    color: black;
+    font-weight: 500;
+    text-decoration: none;
+  }
+  
+  .link-column ul li a:hover {
+    text-decoration: underline;
+  }
+  
+  .text-center {
+    color: black;
+    font-weight: 500;
+  }
+  .row.no-gutters {
+    margin-right: 0;
+    margin-left: 0;
+    background-color: rgb(182, 182, 182);
+  }    
+
+.row>* {
+    flex-shrink: 0;
+    width: 100%;
+    max-width: 100%;
+    padding-right: calc(var(--bs-gutter-x)* .5);
+    padding-left: calc(var(--bs-gutter-x)* .5);
+    margin-top: var(--bs-gutter-y);
+    background-color: rgb(182, 182, 182);
+  }
+.row {
+    --bs-gutter-x: 1.5rem;
+    --bs-gutter-y: 0;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: calc(-1* var(--bs-gutter-y));
+    margin-right: calc(-.5* var(--bs-gutter-x));
+    margin-left: calc(-.5* var(--bs-gutter-x));
+    background-color: rgb(182, 182, 182);
+  }
+.link-column ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-left: 600px;
+}
+.link-column1 ul{
+    list-style-type: none;
+    padding-left: 0;
+    margin-left: 800px;
+    margin-top: -117px;
+}
+a {
+    color: black;
+    font-weight: 500;
+
+    /* text-decoration: underline; */
+}
+.logo-col {
+  position: relative; /* Required for absolute positioning of the logo */
+}
+
+.logo {
+  margin-top: 40px; /* Margin top for the logo */
+  max-width: 200px; /* Adjust the size of the logo */
+  height: auto;
+}

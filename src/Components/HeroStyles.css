@@ -1,0 +1,181 @@
+.hero {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+.HomeBg{
+  height: 10%;
+}
+.video-container {
+  position: relative;
+  height: 75%;
+}
+
+.video {
+  width: 100%;
+  height: 570px;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.hero-mid {
+  width: 100%;
+  object-fit: cover;
+  height: 70vh;
+  position: relative;
+}
+
+.HeroImg {
+  margin: 0;
+  width: 100%;
+}
+
+.hero-text {
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  margin: 30px;
+  font-weight: 800;
+  color: #222;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: #222;
+}
+
+.hero-text .show {
+  text-decoration: none;
+  align-items: center;
+  background: #084a4f;
+  padding: 1rem 2rem;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #fff;
+}
+/*
+.img-fluid {
+  width: 100%;
+  height: 300px;
+}*/
+
+.row {
+  margin-top: 60px;
+  background-color: #f8f9fa;
+}
+@media (min-width: 768px) {
+  .col-md-8 {
+      flex: 0 0 auto;
+      width: 66.66666667%;
+      background-color: #f8f9fa;
+
+  }
+}
+.box-spacing {
+  margin-bottom: -60px; /* Spacing between the rectangles */
+  height: 350px;
+}
+
+/*.card {
+  border: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 0px;
+  overflow: hidden;
+  background: none; /* Ensures no background color */
+
+
+.card img {
+  border-radius: 0;
+  object-fit: cover; /* Ensures proper scaling of images */
+}
+
+.card-body {
+  display: flex;
+  align-items: center; /* Align the text vertically with the image */
+  padding: 0 15px; /* Add some padding on the sides */
+  
+  
+}
+
+.blockquote {
+  font-size: 1.5rem;
+  font-style: italic;
+  font-weight: 700;
+  color: black;
+  margin: 0;
+  line-height: 1.5; /* Adjust the line-height for better readability */
+  width: 100%; /* Ensure the blockquote takes full width */
+  padding: 15px 0; /* Add some padding to the top and bottom */
+  display: flex;
+  align-items: center; /* Center align the blockquote text */
+  margin-top: 15%;
+  
+  
+}
+
+.card {
+  border: none;
+  max-height: 370px;
+  border-radius: 0px;
+  overflow: hidden;
+  background: none;
+  padding: 0; /* Remove padding to ensure no extra space */
+}
+
+.img-fluid {
+  width: 100%;
+  height: 300px;
+}
+
+
+.blockquote p {
+  margin: 0;
+}
+
+@media screen and (max-width: 768px) {
+  .card {
+    margin-bottom: 20px;
+  }
+  .card img {
+    border-radius: 0;
+    width: 100%;
+    height: auto;
+  }
+  .card-body {
+    padding: 15px;
+  }
+}
+.conr h2{
+  margin-top: 50px;
+  color:#014c75;
+  font-size: 2.5rem;
+  font-weight: 700;
+  font-family: "Nanum Gothic", sans-serif !important;
+  text-shadow: 
+    0 0 45px rgba(255, 255, 255, 0.5),
+    0 0 1px rgb(13, 3, 3),
+    0 0 2px rgba(23, 85, 70, 0.14);  
+}
+.col-md-8{
+  max-width: 42.5%;
+  background: rgb(217,217,217);
+  background: linear-gradient(90deg, rgba(217,217,217,1) 0%, rgba(243,245,247,0.9893207282913166) 35%, rgba(255,255,255,1) 100%);}
+.col-md-8-mid{
+  max-width: 50%;
+  margin-left: 22.5%;
+  background: rgb(255,255,255);
+  background: linear-gradient(90deg, rgba(255,255,255,1) 0%, rgba(243,245,247,0.9893207282913166) 50%, rgba(233,231,231,0.9781162464985994) 100%);
+}
+.conr h2 {
+  margin-top: 50px;
+  color: #084a4f;
+  font-size: 2.5rem;
+  font-weight: 700;
+  font-family: "Nanum Gothic", sans-serif !important;
+  text-shadow: 0 0 45px rgba(255, 255, 255, 0.5), 0 0 1px rgb(13, 3, 3), 0 0 2px rgba(23, 85, 70, 0.14);
+  margin-right: 1041px;}
